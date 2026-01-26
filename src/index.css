@@ -1,0 +1,238 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* FitTrack Pro - Fresh, energetic fitness palette */
+    --background: 0 0% 98%;
+    --foreground: 220 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+
+    /* Primary: Vibrant Teal/Emerald */
+    --primary: 162 72% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Soft Gray */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 20% 20%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 45%;
+
+    /* Accent: Warm Orange for energy */
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 162 72% 45%;
+
+    --radius: 0.75rem;
+
+    /* Custom fitness colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+
+    /* Macro colors */
+    --protein: 262 83% 58%;
+    --carbs: 199 89% 48%;
+    --fat: 25 95% 53%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(162, 72%, 45%) 0%, hsl(170, 80%, 40%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(25, 95%, 53%) 0%, hsl(35, 95%, 55%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(162, 72%, 45%) 0%, hsl(199, 89%, 48%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(220, 14%, 98%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(220, 20%, 10%, 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(220, 20%, 10%, 0.08), 0 2px 4px -2px hsl(220, 20%, 10%, 0.05);
+    --shadow-lg: 0 10px 15px -3px hsl(220, 20%, 10%, 0.08), 0 4px 6px -4px hsl(220, 20%, 10%, 0.05);
+    --shadow-xl: 0 20px 25px -5px hsl(220, 20%, 10%, 0.1), 0 8px 10px -6px hsl(220, 20%, 10%, 0.05);
+    --shadow-glow: 0 0 20px hsl(162, 72%, 45%, 0.3);
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 20% 25%;
+    --sidebar-primary: 162 72% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 162 72% 95%;
+    --sidebar-accent-foreground: 162 72% 35%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 162 72% 45%;
+  }
+
+  .dark {
+    --background: 220 20% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 20% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 20% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 162 72% 50%;
+    --primary-foreground: 220 20% 8%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 0 0% 90%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 25 95% 55%;
+    --accent-foreground: 220 20% 8%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 162 72% 50%;
+
+    --success: 142 71% 50%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 0 0% 100%;
+    --info: 199 89% 55%;
+    --info-foreground: 0 0% 100%;
+
+    --protein: 262 83% 65%;
+    --carbs: 199 89% 55%;
+    --fat: 25 95% 60%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(162, 72%, 50%) 0%, hsl(170, 80%, 45%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(25, 95%, 55%) 0%, hsl(35, 95%, 60%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(162, 72%, 50%) 0%, hsl(199, 89%, 55%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(220, 20%, 12%) 0%, hsl(220, 20%, 10%) 100%);
+
+    --shadow-sm: 0 1px 2px 0 hsl(0, 0%, 0%, 0.3);
+    --shadow-md: 0 4px 6px -1px hsl(0, 0%, 0%, 0.4), 0 2px 4px -2px hsl(0, 0%, 0%, 0.3);
+    --shadow-lg: 0 10px 15px -3px hsl(0, 0%, 0%, 0.4), 0 4px 6px -4px hsl(0, 0%, 0%, 0.3);
+    --shadow-xl: 0 20px 25px -5px hsl(0, 0%, 0%, 0.5), 0 8px 10px -6px hsl(0, 0%, 0%, 0.4);
+    --shadow-glow: 0 0 30px hsl(162, 72%, 50%, 0.4);
+
+    --sidebar-background: 220 20% 10%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 162 72% 50%;
+    --sidebar-primary-foreground: 220 20% 8%;
+    --sidebar-accent: 162 72% 15%;
+    --sidebar-accent-foreground: 162 72% 70%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 162 72% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted/50;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/30;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-fitness {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-fitness-lg {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .text-gradient {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Macro colors */
+  .bg-protein {
+    background-color: hsl(var(--protein));
+  }
+
+  .bg-carbs {
+    background-color: hsl(var(--carbs));
+  }
+
+  .bg-fat {
+    background-color: hsl(var(--fat));
+  }
+
+  .text-protein {
+    color: hsl(var(--protein));
+  }
+
+  .text-carbs {
+    color: hsl(var(--carbs));
+  }
+
+  .text-fat {
+    color: hsl(var(--fat));
+  }
+
+  /* Safe area padding for mobile */
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
