@@ -25,10 +25,10 @@ export function StatCard({
   className,
 }: StatCardProps) {
   const variants = {
-    default: "bg-card",
-    primary: "gradient-primary text-primary-foreground",
-    accent: "gradient-accent text-accent-foreground",
-    success: "bg-success text-success-foreground",
+    default: "glass-card",
+    primary: "gradient-primary text-primary-foreground shadow-glow border-none hover:-translate-y-1 hover:shadow-lg transition-all duration-300",
+    accent: "gradient-accent text-accent-foreground shadow-glow border-none hover:-translate-y-1 hover:shadow-lg transition-all duration-300",
+    success: "bg-success text-success-foreground border-none hover:-translate-y-1 hover:shadow-lg transition-all duration-300",
   };
 
   const iconVariants = {
@@ -46,7 +46,7 @@ export function StatCard({
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.3 }}
       className={cn(
-        "relative overflow-hidden rounded-xl p-5 shadow-fitness transition-all hover:shadow-fitness-lg",
+        "relative overflow-hidden rounded-xl p-5",
         variants[variant],
         className
       )}

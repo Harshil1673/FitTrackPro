@@ -4,39 +4,38 @@
 
 @layer base {
   :root {
-    /* FitTrack Pro - Fresh, energetic fitness palette */
-    --background: 0 0% 98%;
-    --foreground: 220 20% 10%;
+    /* PREMIUM LIGHT THEME (Ice Glass) */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
 
     --card: 0 0% 100%;
-    --card-foreground: 220 20% 10%;
+    --card-foreground: 222 47% 11%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 20% 10%;
+    --popover-foreground: 222 47% 11%;
 
-    /* Primary: Vibrant Teal/Emerald */
-    --primary: 162 72% 45%;
+    /* Primary: Electric Cyan */
+    --primary: 192 100% 45%;
     --primary-foreground: 0 0% 100%;
 
-    /* Secondary: Soft Gray */
-    --secondary: 220 14% 96%;
-    --secondary-foreground: 220 20% 20%;
+    /* Secondary: Soft Glass */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
 
-    --muted: 220 14% 96%;
-    --muted-foreground: 220 10% 45%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
 
-    /* Accent: Warm Orange for energy */
-    --accent: 25 95% 53%;
+    /* Accent: Neon Magenta */
+    --accent: 280 80% 60%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 162 72% 45%;
-
-    --radius: 0.75rem;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 192 100% 45%;
+    --radius: 1rem;
 
     /* Custom fitness colors */
     --success: 142 71% 45%;
@@ -47,122 +46,139 @@
     --info-foreground: 0 0% 100%;
 
     /* Macro colors */
-    --protein: 262 83% 58%;
-    --carbs: 199 89% 48%;
-    --fat: 25 95% 53%;
+    --protein: 280 80% 60%;
+    --carbs: 192 100% 45%;
+    --fat: 35 100% 55%;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(162, 72%, 45%) 0%, hsl(170, 80%, 40%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(25, 95%, 53%) 0%, hsl(35, 95%, 55%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(162, 72%, 45%) 0%, hsl(199, 89%, 48%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(220, 14%, 98%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(192, 100%, 45%) 0%, hsl(280, 80%, 60%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(280, 80%, 60%) 0%, hsl(315, 100%, 55%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(192, 100%, 45%) 0%, hsl(280, 80%, 60%) 100%);
+    --gradient-card: linear-gradient(180deg, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0.4) 100%);
 
     /* Shadows */
-    --shadow-sm: 0 1px 2px 0 hsl(220, 20%, 10%, 0.05);
-    --shadow-md: 0 4px 6px -1px hsl(220, 20%, 10%, 0.08), 0 2px 4px -2px hsl(220, 20%, 10%, 0.05);
-    --shadow-lg: 0 10px 15px -3px hsl(220, 20%, 10%, 0.08), 0 4px 6px -4px hsl(220, 20%, 10%, 0.05);
-    --shadow-xl: 0 20px 25px -5px hsl(220, 20%, 10%, 0.1), 0 8px 10px -6px hsl(220, 20%, 10%, 0.05);
-    --shadow-glow: 0 0 20px hsl(162, 72%, 45%, 0.3);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.05), 0 4px 8px -4px rgba(0, 0, 0, 0.03);
+    --shadow-lg: 0 20px 24px -4px rgba(0, 0, 0, 0.08), 0 8px 12px -6px rgba(0, 0, 0, 0.04);
+    --shadow-xl: 0 32px 48px -8px rgba(0, 0, 0, 0.1), 0 16px 24px -12px rgba(0, 0, 0, 0.05);
+    --shadow-glow: 0 0 24px hsla(192, 100%, 45%, 0.3);
 
     /* Sidebar */
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 220 20% 25%;
-    --sidebar-primary: 162 72% 45%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 192 100% 45%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 162 72% 95%;
-    --sidebar-accent-foreground: 162 72% 35%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 162 72% 45%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 192 100% 45%;
   }
 
   .dark {
-    --background: 220 20% 8%;
-    --foreground: 0 0% 95%;
+    /* PREMIUM DARK THEME (Cyber-Athletic/Deep Space) */
+    --background: 240 10% 4%; /* #09090b - super deep dark */
+    --foreground: 0 0% 98%;
 
-    --card: 220 20% 12%;
-    --card-foreground: 0 0% 95%;
+    --card: 240 10% 6%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 220 20% 12%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 240 10% 6%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 162 72% 50%;
-    --primary-foreground: 220 20% 8%;
+    /* Primary: Neon Cyan */
+    --primary: 192 100% 50%;
+    --primary-foreground: 240 10% 4%;
 
-    --secondary: 220 20% 18%;
-    --secondary-foreground: 0 0% 90%;
+    /* Secondary: Deep Glass */
+    --secondary: 240 10% 10%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 220 20% 18%;
-    --muted-foreground: 220 10% 60%;
+    --muted: 240 10% 12%;
+    --muted-foreground: 240 5% 65%;
 
-    --accent: 25 95% 55%;
-    --accent-foreground: 220 20% 8%;
+    /* Accent: Neon Purple/Magenta */
+    --accent: 280 100% 60%;
+    --accent-foreground: 0 0% 98%;
 
-    --destructive: 0 72% 50%;
-    --destructive-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 220 20% 20%;
-    --input: 220 20% 20%;
-    --ring: 162 72% 50%;
+    --border: 240 10% 14%;
+    --input: 240 10% 16%;
+    --ring: 192 100% 50%;
 
     --success: 142 71% 50%;
-    --success-foreground: 0 0% 100%;
+    --success-foreground: 0 0% 98%;
     --warning: 38 92% 55%;
-    --warning-foreground: 0 0% 100%;
+    --warning-foreground: 0 0% 98%;
     --info: 199 89% 55%;
-    --info-foreground: 0 0% 100%;
+    --info-foreground: 0 0% 98%;
 
-    --protein: 262 83% 65%;
-    --carbs: 199 89% 55%;
-    --fat: 25 95% 60%;
+    --protein: 280 100% 65%;
+    --carbs: 192 100% 50%;
+    --fat: 35 100% 60%;
 
-    --gradient-primary: linear-gradient(135deg, hsl(162, 72%, 50%) 0%, hsl(170, 80%, 45%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(25, 95%, 55%) 0%, hsl(35, 95%, 60%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(162, 72%, 50%) 0%, hsl(199, 89%, 55%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(220, 20%, 12%) 0%, hsl(220, 20%, 10%) 100%);
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(192, 100%, 50%) 0%, hsl(280, 100%, 60%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(280, 100%, 60%) 0%, hsl(315, 100%, 55%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(192, 100%, 50%) 0%, hsl(280, 100%, 60%) 100%);
+    --gradient-card: linear-gradient(180deg, rgba(20, 20, 25, 0.6) 0%, rgba(10, 10, 15, 0.4) 100%);
 
-    --shadow-sm: 0 1px 2px 0 hsl(0, 0%, 0%, 0.3);
-    --shadow-md: 0 4px 6px -1px hsl(0, 0%, 0%, 0.4), 0 2px 4px -2px hsl(0, 0%, 0%, 0.3);
-    --shadow-lg: 0 10px 15px -3px hsl(0, 0%, 0%, 0.4), 0 4px 6px -4px hsl(0, 0%, 0%, 0.3);
-    --shadow-xl: 0 20px 25px -5px hsl(0, 0%, 0%, 0.5), 0 8px 10px -6px hsl(0, 0%, 0%, 0.4);
-    --shadow-glow: 0 0 30px hsl(162, 72%, 50%, 0.4);
+    --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.5), 0 4px 8px -4px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 20px 24px -4px rgba(0, 0, 0, 0.6), 0 8px 12px -6px rgba(0, 0, 0, 0.5);
+    --shadow-xl: 0 32px 48px -8px rgba(0, 0, 0, 0.7), 0 16px 24px -12px rgba(0, 0, 0, 0.6);
+    --shadow-glow: 0 0 30px hsla(192, 100%, 50%, 0.4);
 
-    --sidebar-background: 220 20% 10%;
-    --sidebar-foreground: 0 0% 90%;
-    --sidebar-primary: 162 72% 50%;
-    --sidebar-primary-foreground: 220 20% 8%;
-    --sidebar-accent: 162 72% 15%;
-    --sidebar-accent-foreground: 162 72% 70%;
-    --sidebar-border: 220 20% 18%;
-    --sidebar-ring: 162 72% 50%;
+    --sidebar-background: 240 10% 4%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 192 100% 50%;
+    --sidebar-primary-foreground: 240 10% 4%;
+    --sidebar-accent: 240 10% 12%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 240 10% 12%;
+    --sidebar-ring: 192 100% 50%;
   }
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   * {
     @apply border-border;
   }
 
-  body {
-    @apply bg-background text-foreground antialiased;
-    font-feature-settings: "rlig" 1, "calt" 1;
+  /* Hide default cursor on desktop devices because we have a custom animated one */
+  @media (pointer: fine) {
+    *, *::before, *::after {
+      cursor: none !important;
+    }
   }
 
-  /* Custom scrollbar */
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary transition-colors duration-500;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    overflow-x: hidden;
+  }
+
+  /* Custom Sleek Scrollbar */
   ::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
+    width: 6px;
+    height: 6px;
   }
 
   ::-webkit-scrollbar-track {
-    @apply bg-muted/50;
+    @apply bg-transparent;
   }
 
   ::-webkit-scrollbar-thumb {
-    @apply bg-muted-foreground/20 rounded-full;
+    @apply bg-muted-foreground/30 rounded-full transition-colors;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    @apply bg-muted-foreground/30;
+    @apply bg-primary/60;
   }
 }
 
@@ -181,6 +197,15 @@
 
   .gradient-card {
     background: var(--gradient-card);
+  }
+
+  /* Glassmorphism Panels */
+  .glass-panel {
+    @apply bg-background/60 backdrop-blur-2xl border border-white/5;
+  }
+
+  .glass-card {
+    @apply bg-card/60 backdrop-blur-xl border border-white/5 shadow-fitness hover:border-white/10 hover:shadow-glow hover:-translate-y-1 transition-all duration-300;
   }
 
   .shadow-fitness {
@@ -203,36 +228,13 @@
   }
 
   /* Macro colors */
-  .bg-protein {
-    background-color: hsl(var(--protein));
-  }
+  .bg-protein { background-color: hsl(var(--protein)); }
+  .bg-carbs { background-color: hsl(var(--carbs)); }
+  .bg-fat { background-color: hsl(var(--fat)); }
+  .text-protein { color: hsl(var(--protein)); }
+  .text-carbs { color: hsl(var(--carbs)); }
+  .text-fat { color: hsl(var(--fat)); }
 
-  .bg-carbs {
-    background-color: hsl(var(--carbs));
-  }
-
-  .bg-fat {
-    background-color: hsl(var(--fat));
-  }
-
-  .text-protein {
-    color: hsl(var(--protein));
-  }
-
-  .text-carbs {
-    color: hsl(var(--carbs));
-  }
-
-  .text-fat {
-    color: hsl(var(--fat));
-  }
-
-  /* Safe area padding for mobile */
-  .safe-bottom {
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-  }
-
-  .safe-top {
-    padding-top: env(safe-area-inset-top, 0px);
-  }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .safe-top { padding-top: env(safe-area-inset-top, 0px); }
 }

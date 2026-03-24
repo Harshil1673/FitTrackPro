@@ -226,7 +226,7 @@ export default function Dashboard() {
 
         <div className="grid lg:grid-cols-3 gap-6">
           {/* Progress */}
-          <Card className="lg:col-span-1 shadow-fitness">
+          <Card className="lg:col-span-1 glass-card">
             <CardHeader className="pb-2">
               <CardTitle className="text-lg">Today's Progress</CardTitle>
             </CardHeader>
@@ -243,7 +243,7 @@ export default function Dashboard() {
           </Card>
 
           {/* Macros */}
-          <Card className="lg:col-span-1 shadow-fitness">
+          <Card className="lg:col-span-1 glass-card">
             <CardHeader className="pb-2">
               <CardTitle className="text-lg">Macronutrients</CardTitle>
             </CardHeader>
@@ -265,7 +265,7 @@ export default function Dashboard() {
           </Card>
 
           {/* Weight Trend */}
-          <Card className="lg:col-span-1 shadow-fitness">
+          <Card className="lg:col-span-1 glass-card">
             <CardHeader className="pb-2 flex flex-row items-center justify-between">
               <CardTitle className="text-lg">Weight Trend</CardTitle>
               <Button variant="ghost" size="sm" onClick={() => navigate("/progress")}>

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useAuth } from "@/contexts/AuthContext";
+import { useTheme } from "@/components/theme-provider";
 import { supabase } from "@/integrations/supabase/client";
 import { AppLayout } from "@/components/layout/AppLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -34,9 +35,9 @@ interface Profile {
 
 export default function ProfilePage() {
   const { user, signOut } = useAuth();
+  const { theme, setTheme } = useTheme();
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [darkMode, setDarkMode] = useState(false);
   const [profile, setProfile] = useState<Profile>({
     full_name: "",
     height_cm: null,
@@ -49,11 +50,6 @@ export default function ProfilePage() {
     target_carbs: 200,
     target_fat: 65,
   });
-
-  useEffect(() => {
-    const isDark = document.documentElement.classList.contains("dark");
-    setDarkMode(isDark);
-  }, []);
 
   useEffect(() => {
     const fetchOrCreateProfile = async () => {
@@ -146,16 +142,6 @@ export default function ProfilePage() {
     setSaving(false);
   };
 
-  const toggleDarkMode = () => {
-    const newMode = !darkMode;
-    setDarkMode(newMode);
-    if (newMode) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
-  };
-
   const getInitials = (name: string | null) => {
     if (!name) return "U";
     return name
@@ -186,7 +172,7 @@ export default function ProfilePage() {
         </div>
 
         {/* Profile Card */}
-        <Card className="shadow-fitness">
+        <Card className="glass-card">
           <CardContent className="pt-6">
             <div className="flex items-center gap-4">
               <Avatar className="h-16 w-16">
@@ -203,7 +189,7 @@ export default function ProfilePage() {
         </Card>
 
         {/* Personal Info */}
-        <Card className="shadow-fitness">
+        <Card className="glass-card">
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg">
               <User className="h-5 w-5" />
@@ -264,7 +250,7 @@ export default function ProfilePage() {
         </Card>
 
         {/* Nutrition Targets */}
-        <Card className="shadow-fitness">
+        <Card className="glass-card">
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg">
               <Settings className="h-5 w-5" />
@@ -298,7 +284,7 @@ export default function ProfilePage() {
         </Card>
 
         {/* Preferences */}
-        <Card className="shadow-fitness">
+        <Card className="glass-card">
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg">
               <Settings className="h-5 w-5" />
@@ -308,13 +294,13 @@ export default function ProfilePage() {
           <CardContent className="space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
-                {darkMode ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
+                {theme === "dark" ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
                 <div>
                   <p className="font-medium">Dark Mode</p>
                   <p className="text-sm text-muted-foreground">Switch between light and dark themes</p>
                 </div>
               </div>
-              <Switch checked={darkMode} onCheckedChange={toggleDarkMode} />
+              <Switch checked={theme === "dark"} onCheckedChange={(checked) => setTheme(checked ? "dark" : "light")} />
             </div>
             <Separator />
             <div className="grid sm:grid-cols-2 gap-4">
@@ -353,7 +339,7 @@ export default function ProfilePage() {
         </Card>
 
         {/* Account */}
-        <Card className="shadow-fitness">
+        <Card className="glass-card">
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg">
               <Shield className="h-5 w-5" />
